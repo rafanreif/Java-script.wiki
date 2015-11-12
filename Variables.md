@@ -31,6 +31,7 @@ var precio = 50;
 var impuesto = 50*10/100;
 
 alert("El impuesto es " +  precio + " y el impuesto " + impuesto)
+
 ```
 
 --calcular el total y mostrarlo en pantalla
